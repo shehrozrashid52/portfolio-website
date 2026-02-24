@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Project - Sheroz Rashid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-detail {
+            min-height: 100vh;
+            padding-top: 100px;
+            padding-bottom: 4rem;
+        }
+        
+        .project-hero {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 3rem 4rem;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: rgba(245, 245, 245, 0.6);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: color 0.3s;
+        }
+        
+        .back-link:hover {
+            color: #f5f5f5;
+        }
+        
+        .project-title {
+            font-size: 4rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .meta-label {
+            font-size: 0.875rem;
+            color: rgba(245, 245, 245, 0.6);
+        }
+        
+        .meta-value {
+            font-weight: 500;
+        }
+        
+        .project-actions {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .btn-view, .btn-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #10b981;
+            color: #000;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        
+        .btn-view:hover, .btn-link:hover {
+            background: #0ea572;
+        }
+        
+        .project-image-large {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto 4rem;
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .project-image-large img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 3rem;
+        }
+        
+        .content-section {
+            margin-bottom: 3rem;
+        }
+        
+        .content-section h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .content-section p {
+            color: rgba(245, 245, 245, 0.7);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .content-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .content-section li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: rgba(245, 245, 245, 0.7);
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+        
+        .content-section li::before {
+            content: '→';
+            color: #10b981;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        
+        .tech-tag {
+            padding: 0.5rem 1rem;
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 9999px;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sheroz<span>.</span></a>
+        <div class="nav-links">
+            <a href="index.html#work">Work</a>
+            <a href="index.html#journey">Journey</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/shehrozrashid52" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sheroz-rashid-30752326a/" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="mailto:rashidshehroz6@gmail.com">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+        </div>
+    </nav>
+
+    <div class="project-detail">
+        <div class="project-hero">
+            <a href="#" id="back-link" class="back-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                <span id="back-text">Back</span>
+            </a>
+            
+            <h1 class="project-title" id="project-title">Project Title</h1>
+            
+            <div class="project-meta" id="project-meta"></div>
+            
+            <div class="project-actions" id="project-actions"></div>
+        </div>
+        
+        <div class="project-image-large" id="project-image-container"></div>
+        
+        <div class="project-content" id="project-content"></div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Sheroz Rashid. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="https://github.com/shehrozrashid52" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/sheroz-rashid-30752326a/" target="_blank">LinkedIn</a>
+            <a href="mailto:rashidshehroz6@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <script src="project.js"></script>
+</body>
+</html>

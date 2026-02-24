@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Analytics Dashboard - Sheroz Rashid</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-detail {
+            min-height: 100vh;
+            padding-top: 100px;
+            padding-bottom: 4rem;
+        }
+        
+        .project-hero {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 3rem 4rem;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: rgba(245, 245, 245, 0.6);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: color 0.3s;
+        }
+        
+        .back-link:hover {
+            color: #f5f5f5;
+        }
+        
+        .project-title {
+            font-size: 4rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+        
+        .meta-label {
+            font-size: 0.875rem;
+            color: rgba(245, 245, 245, 0.6);
+        }
+        
+        .meta-value {
+            font-weight: 500;
+        }
+        
+        .project-actions {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        
+        .btn-view {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #10b981;
+            color: #000;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        
+        .btn-view:hover {
+            background: #0ea572;
+        }
+        
+        .project-image-large {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto 4rem;
+            border-radius: 1rem;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .project-image-large img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 3rem;
+        }
+        
+        .content-section {
+            margin-bottom: 3rem;
+        }
+        
+        .content-section h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        
+        .content-section p {
+            color: rgba(245, 245, 245, 0.7);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .content-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .content-section li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            color: rgba(245, 245, 245, 0.7);
+            margin-bottom: 0.75rem;
+            line-height: 1.8;
+        }
+        
+        .content-section li::before {
+            content: '→';
+            color: #10b981;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        
+        .tech-tag {
+            padding: 0.5rem 1rem;
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: 9999px;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sheroz<span>.</span></a>
+        <div class="nav-links">
+            <a href="index.html#work">Work</a>
+            <a href="index.html#journey">Journey</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="mailto:hello@example.com">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Project Detail -->
+    <div class="project-detail">
+        <div class="project-hero">
+            <a href="category.html?category=data-analysis" class="back-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Back to Data Analysis
+            </a>
+            
+            <h1 class="project-title">Sales Analytics Dashboard</h1>
+            
+            <div class="project-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Category</span>
+                    <span class="meta-value">Data Analysis</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Tools Used</span>
+                    <span class="meta-value">Microsoft Excel, Power Query, Pivot Tables</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Year</span>
+                    <span class="meta-value">2024</span>
+                </div>
+            </div>
+            
+            <div class="project-actions">
+                <a href="images/Data Analysis/DV Project (Dashoard).xlsx" class="btn-view" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    View Project
+                </a>
+            </div>
+        </div>
+        
+        <div class="project-image-large">
+            <img src="images/Data Analysis/Sales Analytics Dashoboard.png" alt="Sales Analytics Dashboard">
+        </div>
+        
+        <div class="project-content">
+            <div class="content-section">
+                <h2>Project Overview</h2>
+                <p>Interactive Data Visualization Dashboard built in Microsoft Excel to transform raw data into meaningful insights through charts, KPIs, and structured analysis. Enables quick decision-making by presenting key business metrics in a clear, organized format.</p>
+            </div>
+            
+            <div class="content-section">
+                <h2>Key Features</h2>
+                <ul>
+                    <li>KPI tracking: Total Sales, Orders, Profit, Average Sales, Growth %</li>
+                    <li>Interactive slicers for filtering by category, region, or date</li>
+                    <li>Multiple chart types: Bar, Column, Pie/Donut, Line charts</li>
+                    <li>Dynamic pivot tables with automatic updates</li>
+                    <li>Data cleaning and standardization processes</li>
+                </ul>
+            </div>
+            
+            <div class="content-section">
+                <h2>Tools & Technologies</h2>
+                <div class="tech-tags">
+                    <span class="tech-tag">Microsoft Excel</span>
+                    <span class="tech-tag">Pivot Tables</span>
+                    <span class="tech-tag">Pivot Charts</span>
+                    <span class="tech-tag">Slicers</span>
+                    <span class="tech-tag">Conditional Formatting</span>
+                    <span class="tech-tag">KPI Cards</span>
+                </div>
+            </div>
+            
+            <div class="content-section">
+                <h2>Impact</h2>
+                <p>Reduces data interpretation time from hours to seconds. Provides instant performance summaries, highlights trends visually, and supports data-driven decision-making. Users can understand entire datasets within seconds instead of going through thousands of rows.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Sheroz Rashid. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </footer>
+</body>
+</html>
